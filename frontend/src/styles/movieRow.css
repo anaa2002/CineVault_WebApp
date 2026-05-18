@@ -1,0 +1,23 @@
+.movie-row {
+  margin: 2.4rem 0;
+}
+
+.movie-row-title {
+  margin: 0 0 1rem;
+  font-size: 1.35rem;
+}
+
+.movie-row-scroll {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* old Edge/IE */
+}
+
+.movie-row-scroll::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+

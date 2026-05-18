@@ -1,0 +1,79 @@
+.search-page {
+  min-height: 100vh;
+  background: #050505;
+  color: white;
+}
+
+.search-content {
+  padding: 3rem 2rem;
+}
+
+.search-header {
+  max-width: 720px;
+  margin-bottom: 2rem;
+}
+
+.search-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 5vw, 4rem);
+}
+
+.search-header p {
+  margin: 0;
+  color: #b8b8b8;
+  font-size: 1.05rem;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.8rem;
+  max-width: 720px;
+  margin-bottom: 2rem;
+}
+
+.search-input {
+  flex: 1;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  padding: 0.9rem 1.2rem;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.search-button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem 1.2rem;
+  background: white;
+  color: #050505;
+  font-weight: 800;
+}
+
+.search-status {
+  color: #c8c8c8;
+}
+
+.search-error {
+  color: #ff8f8f;
+}
+
+.search-results h2 {
+  margin: 0 0 1.2rem;
+}
+
+.search-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1.3rem;
+}
+
+.search-grid .movie-card {
+  width: 100%;
+  flex: initial;
+}

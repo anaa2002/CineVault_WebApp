@@ -1,0 +1,20 @@
+.home-page {
+  min-height: 100vh;
+  background: #050505;
+}
+
+.home-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 2rem 3rem;
+}
+
+.home-loading,
+.home-error {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #050505;
+  color: white;
+  font-size: 1.4rem;
+}

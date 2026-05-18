@@ -1,0 +1,149 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  background: rgba(0, 0, 0, 0.78);
+}
+
+.movie-modal {
+  position: relative;
+  width: min(950px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 1.3rem;
+  background: #111;
+  color: white;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.65);
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 3;
+  width: 2.4rem;
+  height: 2.4rem;
+  border: none;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  font-weight: 900;
+}
+
+.movie-modal-hero {
+  height: 280px;
+  background-size: cover;
+  background-position: center;
+}
+
+.movie-modal-content {
+  padding: 1.5rem;
+}
+
+.movie-modal-main {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.movie-modal-poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  display: block;
+  border-radius: 0.9rem;
+}
+
+.movie-modal-info h2 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1;
+}
+
+.movie-modal-meta {
+  margin: 0 0 1rem;
+  color: #d5d5d5;
+  font-weight: 700;
+}
+
+.movie-modal-genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.movie-modal-genres span {
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  background: rgba(255, 255, 255, 0.12);
+  color: #e8e8e8;
+  font-size: 0.85rem;
+}
+
+.movie-modal-overview {
+  max-width: 680px;
+  margin: 0 0 1.5rem;
+  color: #e6e6e6;
+  line-height: 1.65;
+}
+
+.movie-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.movie-modal-button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.8rem 1.15rem;
+  font-weight: 800;
+}
+
+.movie-modal-button.primary {
+  background: white;
+  color: #050505;
+}
+
+.movie-modal-button.secondary {
+  background: rgba(255, 255, 255, 0.14);
+  color: white;
+}
+
+.movie-modal-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.modal-status {
+  color: #c8c8c8;
+}
+
+.modal-error {
+  color: #ff8f8f;
+}
+
+@media (max-width: 700px) {
+  .modal-backdrop {
+    padding: 0;
+    align-items: stretch;
+  }
+
+  .movie-modal {
+    max-height: 100vh;
+    border-radius: 0;
+  }
+
+  .movie-modal-main {
+    grid-template-columns: 1fr;
+  }
+
+  .movie-modal-poster {
+    max-width: 220px;
+  }
+}
